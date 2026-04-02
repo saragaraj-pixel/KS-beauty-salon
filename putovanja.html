@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Putovanja | Travel Company</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="./avion.png">
+</head>
+
+<body>
+  
+<div class="header-wrapper">
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark main-nav">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">
+        <i class="bi bi-airplane-engines text-white"></i>
+        Travel Company
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+        data-bs-target="#mainNav" aria-controls="mainNav"
+        aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto gap-lg-3">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html">Početna</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="putovanja.html">Putovanja</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#kontakt">Kontakt</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="o_nama.html">O nama</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- TOPBAR -->
+  <div class="topbar">
+    <div class="container d-flex justify-content-between align-items-center py-2">
+
+      <div class="d-flex align-items-center gap-3">
+          <i class="bi bi-facebook"></i>
+          <i class="bi bi-instagram"></i>
+          <i class="bi bi-youtube"></i>
+
+        <span class="text-dark">
+          <i class="bi bi-envelope"></i> info@travel.hr
+        </span>
+
+        <span class="text-dark d-none d-md-inline">
+          <i class="bi bi-telephone"></i> +385 1 411 8888
+        </span>
+      </div>
+
+      <div class="d-flex gap-3">
+        <a href="#" class="text-dark text-decoration-none"data-bs-toggle="modal" data-bs-target="#loginModal">Prijava</a>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<section class="container py-5">
+  <h1 class="trip-title">Naša putovanja</h1>
+
+  <p class="lead text-muted mb-4">
+  Odaberi destinaciju i pronađi savršen odmor — city break, luksuzno ljetovanje ili egzotičnu avanturu.
+  </p>
+  <div class="row g-4">
+    
+    <div class="col-md-4">
+      <a href="pariz.html" class="travel-card">
+        <img src="./pariz.jpg" alt="Pariz">
+        <div class="card-overlay">
+          <h3>Pariz</h3>
+          <p>Grad svjetla, umjetnosti i bezvremenskog šarma</p>
+        </div>
+      </a>
+    </div>
+
+    <div class="col-md-4">
+      <a href="london.html" class="travel-card">
+        <img src="./london.jpg" alt="London">
+        <div class="card-overlay">
+          <h3>London</h3>
+          <p>Kraljevska tradicija u spoju s modernim stilom</p>
+        </div>
+      </a>
+    </div>
+
+    <div class="col-md-4">
+      <a href="dubai.html" class="travel-card">
+        <img src="./dubai.jpg" alt="Dubai">
+        <div class="card-overlay">
+          <h3>Dubai</h3>
+          <p>Futuristička arhitektura i pustinjske avanture</p>
+        </div>
+      </a>
+    </div>
+
+        <div class="col-md-4">
+      <a href="egipat.html" class="travel-card">
+        <img src="./egipat.jpg" alt="Egipat">
+        <div class="card-overlay">
+          <h3>Egipat</h3>
+          <p>Piramide i drevne tajne</p>
+        </div>
+      </a>
+    </div>
+
+    <div class="col-md-4">
+      <a href="meksiko.html" class="travel-card">
+        <img src="./meksiko.jpg" alt="Meksiko">
+        <div class="card-overlay">
+          <h3>Meksiko</h3>
+          <p>Tirkizno morei nezaboravne avanture</p>
+        </div>
+      </a>
+    </div>
+
+    <div class="col-md-4">
+      <a href="japan.html" class="travel-card">
+        <img src="./japan.jpg" alt="Japan">
+        <div class="card-overlay">
+          <h3>Japan</h3>
+          <p>Autentična Azija</p>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+  <!-- KONTAKT -->
+  <section id="kontakt" class="main-nav py-5 text-white">
+    <div class="container text-center">
+      <h2 class="fw-bold">Kontakt</h2>
+      <p class="mb-4">Javi nam se i složit ćemo ponudu prema tvojim željama.</p>
+
+      <div class="row g-3 justify-content-center">
+        <div class="col-md-4">
+          <div class="p-3 border border-secondary rounded-4 h-100">
+            <i class="bi bi-envelope fs-3"></i>
+            <p class="mb-1 fw-bold">Email</p>
+            <p class="mb-0">info@travel.hr</p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="p-3 border border-secondary rounded-4 h-100">
+            <i class="bi bi-telephone fs-3"></i>
+            <p class="mb-1 fw-bold">Telefon</p>
+            <p class="mb-0">+385 1 411 8888</p>
+          </div>
+        </div>
+      </div>
+
+      <a class="btn btn-outline-light rounded-pill px-4 mt-4" href="o_nama.html">
+        Više o nama
+      </a>
+    </div>
+  </section>
+
+  <footer class="main-nav py-4 text-white">
+    <div class="container text-center">
+      <p class="mb-0">
+        &copy; 2026 <i class="bi bi-airplane-engines text-white"></i> Travel Company
+      </p>
+    </div>
+  </footer>
+
+  <script
+  src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js">
+</script>
+
+<div class="modal fade" id="loginModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Prijava</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <form id="loginForm">
+          <div class="mb-3">
+            <label class="form-label">E-mail</label>
+            <input type="email" class="form-control" required>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Lozinka</label>
+            <input type="password" class="form-control" required>
+          </div>
+
+          <button type="submit" class="btn btn-success w-100">
+            Prijavi se
+          </button>
+        </form>
+
+        <p class="small text-center mt-3 mb-0">
+          Nemaš račun?
+          <a href="#"
+             data-bs-dismiss="modal"
+             data-bs-toggle="modal"
+             data-bs-target="#registerModal">
+            Registriraj se
+          </a>
+        </p>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="registerModal" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Registracija</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <form id="registerForm">
+
+          <div class="mb-3">
+            <label class="form-label">Ime i prezime</label>
+            <input type="text" class="form-control" required>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">E-mail</label>
+            <input type="email" class="form-control" required>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Lozinka</label>
+            <input type="password" class="form-control" required>
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Ponovi lozinku</label>
+            <input type="password" class="form-control" required>
+          </div>
+
+          <div class="form-check mb-3">
+            <input class="form-check-input" type="checkbox" required>
+            <label class="form-check-label">
+              Slažem se s Izjavom o privatnosti
+            </label>
+          </div>
+
+          <button type="submit" class="btn btn-success w-100">
+            Registriraj se
+          </button>
+
+        </form>
+
+        <p class="small text-center mt-3 mb-0">
+          Već imaš račun?
+          <a href="#"
+             data-bs-dismiss="modal"
+             data-bs-toggle="modal"
+             data-bs-target="#loginModal">
+            Prijavi se
+          </a>
+        </p>
+      </div>
+
+    </div>
+  </div>
+</div>
+</body>
+</html>
+

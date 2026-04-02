@@ -1,0 +1,328 @@
+.header-wrapper {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1050;
+}
+
+.main-nav {
+  background-color: #142a44;
+}
+
+.topbar {
+  background-color: #e5f0f1;
+}
+
+body {
+  padding-top: 80px; 
+}
+
+.explore-media{
+  aspect-ratio: 16 / 9;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+.explore-video{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.newsletter{
+  background: #ffffff;
+  padding: 60px 0;
+  border-top: 1px solid #ececec;
+  border-bottom: 1px solid #ececec;
+}
+
+/* lijevi dio */
+.nl-left{
+  display:flex;
+  align-items:center;
+  gap:18px;
+}
+
+.nl-icon{
+  width: 90px;
+  height: auto;
+}
+
+.nl-title{
+  margin:0 0 6px;
+  font-size: 28px;
+  font-weight: 800;
+  color:#1b1b1b;
+}
+
+.nl-sub{
+  margin:0;
+  color:#1f3a5f;
+  line-height:1.35;
+  font-size:18px;
+}
+
+.nl-sub a{
+  color:#1f66ff;
+  text-decoration:none;
+}
+.nl-sub a:hover{ text-decoration:underline; }
+
+/* forma desno */
+.nl-form{
+  display:flex;
+  width:100%;
+  max-width: 640px;
+  background:#fff;
+  border:1px solid #dfe3ea;
+  border-radius: 6px;
+  overflow:hidden;
+}
+
+.nl-input{
+  flex:1;
+  border:0;
+  padding: 16px 16px;
+  font-size:16px;
+  outline:none;
+}
+
+.nl-btn{
+  border:0;
+  background:#142a44;
+  color:#fff;
+  padding: 0 24px;
+  font-weight:800;
+  letter-spacing:.4px;
+  cursor:pointer;
+}
+
+.nl-btn:hover{ filter: brightness(1.05); }
+
+.nl-note{
+  margin: 10px 0 0;
+  max-width: 700px;
+  font-size: 14px;
+  color:#333;
+}
+
+.nl-note a{
+  color:#1f66ff;
+  text-decoration:none;
+}
+.nl-note a:hover{ text-decoration:underline; }
+
+#home-section {
+  height: 650px;
+  background: url("./turistička-agencija-slika.jpg");
+  background-position: center top;
+  background-attachment: fixed;
+  background-size: cover;
+}
+
+#home-section > .curtain {
+  background-color: #212529bb;
+}
+
+#home-section h1 {
+  text-shadow: 0 4px 20px rgba(0,0,0,0.6);
+}
+
+#home-section p {
+  text-shadow: 0 2px 10px rgba(0,0,0,0.6);
+}
+.check-outer {
+  width: 36px;
+  height: 36px;
+  font-size: 30px;
+}
+
+.img-container-left {
+  border-bottom-left-radius: 10px;
+  border-top-left-radius: 100px;
+  border-bottom-right-radius: 100px;
+  border-top-right-radius: 10px;
+}
+
+.img-container-right {
+  border-bottom-left-radius: 100px;
+  border-top-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+  border-top-right-radius: 100px;
+}
+
+/* Ringišpil */
+.review-slide {
+  height: 420px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.review-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55); 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.review-box {
+  color: #fff;
+  text-align: center;
+  max-width: 700px;
+  padding: 30px;
+  background: rgba(0, 0, 0, 0.4);
+  border-radius: 20px;
+  backdrop-filter: blur(4px);
+}
+
+.review-stars {
+  color: #ffc107;
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+}
+
+.review-box p {
+  font-size: 1.2rem;
+  text-shadow: 2px 2px 8px rgba(116, 137, 208, 0.53);
+}
+
+/* Karta */
+.about-map {
+  width: 100%;
+  height: 400px;      
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  margin-bottom: 2rem;
+}
+
+/* Travel ponude */
+.travel-card {
+  position: relative;
+  display: block;
+  height: 280px;
+  border-radius: 16px;
+  overflow: hidden;
+  text-decoration: none;
+}
+
+.travel-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.travel-card:hover img {
+  transform: scale(1.08);
+}
+
+.card-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.6), rgba(0,0,0,0.1));
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 20px;
+}
+
+.card-overlay h3 {
+  margin: 0;
+  font-weight: 700;
+}
+
+/* galerija hero */
+.hero-large { height: 380px; object-fit: cover; }
+.hero-small { height: 185px; object-fit: cover; }
+
+/* naslov */
+h1.display-6 { font-size: 28px; }
+
+/* tablica */
+.price-table th, .price-table td {
+  vertical-align: middle;
+  border: 1px solid #ddd;
+}
+.price-table tbody tr td { padding: .75rem; }
+
+.gallery-img {
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.gallery-img:hover {
+  transform: scale(1.03);
+}
+
+#kontakt-forma {
+  scroll-margin-top: 120px; 
+}
+
+.gallery-grid{
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  grid-template-rows: 260px 260px;
+  gap: 18px;
+}
+
+.gallery-grid a{
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 18px;
+  position: relative;
+}
+
+.gallery-grid img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .5s ease;
+}
+
+/* hover efekt */
+.gallery-grid a:hover img{
+  transform: scale(1.08);
+}
+
+/* velika slika */
+.gallery-grid .big{
+  grid-row: 1 / span 2;
+}
+
+.trip-title{
+  font-size: clamp(1.6rem, 2.6vw, 2.4rem);
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  margin: 0 0 18px;
+  color: #0f2a1d;
+}
+.trip-title::after{
+  content:"";
+  display:block;
+  width: 110px;
+  height: 4px;
+  border-radius: 999px;
+  background: #ff8a00; 
+  margin-top: 10px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .img-outer {
+    height: 200px;
+  }
+
+  body {
+    padding-top: 120px;
+  }
+}
